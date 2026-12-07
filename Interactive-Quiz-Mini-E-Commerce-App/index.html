@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desk &amp; Study Shop | Mini E-Commerce App</title>
+  <meta name="description" content="A demo shop with a working cart built with HTML, CSS and JavaScript.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1>Desk &amp; Study Shop</h1>
+      <a href="#cart-section" class="cart-link" aria-label="Go to cart">
+        <span aria-hidden="true">🛒</span>
+        <span class="badge" id="cart-count" aria-live="polite">0</span>
+      </a>
+    </div>
+  </header>
+
+  <div class="demo-banner">Demo project: no real products, no real payments.</div>
+
+  <main class="container layout">
+    <section class="catalogue" aria-labelledby="catalogue-title">
+      <div class="section-head">
+        <h2 id="catalogue-title">Catalogue</h2>
+        <label class="filter">
+          <span>Category</span>
+          <select id="category-filter"></select>
+        </label>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <aside class="cart" id="cart-section" aria-labelledby="cart-title">
+      <h2 id="cart-title">Your cart</h2>
+      <div id="cart-content"></div>
+    </aside>
+  </main>
+
+  <dialog id="checkout-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-body">
+      <p class="demo-tag">DEMONSTRATION ONLY: no payment is taken</p>
+      <h2 id="dialog-title">Order preview</h2>
+      <ul id="dialog-items" class="dialog-items"></ul>
+      <dl id="dialog-totals" class="totals"></dl>
+      <p class="small">Please do not enter any card or personal details. This is a practice project.</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-secondary" id="dialog-close">Back to shop</button>
+        <button type="button" class="btn" id="dialog-confirm">Confirm demo order</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">Mini E-Commerce App | Fullstack Web Development, Project 5</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
